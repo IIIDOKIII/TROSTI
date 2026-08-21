@@ -1,0 +1,25 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+/.kotlin/
+/.codex-*
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Локальные результаты сборки и материалы ручного тестирования.
+/*.apk
+/*.zip
+/*.png
+/*.mp4
+/*.ass
+/*.srt
+
+# Ключи подписи никогда не должны попадать в публичный репозиторий.
+*.jks
+*.keystore
+keystore.properties
